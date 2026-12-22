@@ -1,0 +1,67 @@
+<!Doctype html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experiment-5</title>
+</head>
+<body>
+<h1 style="text align"=center">Student Registration Form</h1>
+<form action="/form.html" name="form" method="post">
+<label for ="name">Full Name :</label>
+<input type="text" id="name" name="name" placeholder="Enter your Full name" required>
+<br><br>
+<label for ="email">Email:</label>
+<input type="email" id="email" name="email" placeholder="Enter valid email address" required>
+<br><br>
+<label for "father name">Enter father's Name:</label>
+<br><br>
+<label for="pass">Password:</label>
+    <input type="password" id="pass" name="pass" placeholder="Enter Password" required>
+    <br><br>
+    <label for="gender">Gender:</label>
+    <input type="radio" id="male" name="gender" value="male" required>
+    <label for="male">Male</label>
+    <input type="radio" id="female" name="gender" value="female" required>
+    <label for="female">Female</label>
+    <br><br>
+    <label for="select">Course:</labelfor>
+        <select name="select" id="select">
+            <option value="">--Select Course--</option>
+            <option value="CSE">CSE</option>
+            <option value="CSE-AIML">CSE-AIML</option>
+            <option value="ECE">ECE</option>
+        </select>
+        <br><br>
+
+        <label for="tel">Contact No.</label>
+        <input type="tel" id="tel" name="tel" placeholder="Enter Phone number" required></label>
+
+    <br><br>
+    <label for="Add">Address:</label>
+    <br>
+    <textarea name="text" id="Add" rows="4" cols="50" placeholder="Enter your Address" required></textarea>
+    <br><br>
+
+    <input type="Submit" value="Register">
+    <input type="Reset" value="Clear">
+    <hr>
+    <p align="center">&copy;2025 Student Registration Portal</p>
+
+</form>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
